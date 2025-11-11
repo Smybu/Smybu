@@ -16,4 +16,9 @@ console.log("On my GitHub, you'll find diverse projects built with various techn
   </h3>
 </div>
 
-<h2 align="center">Stats ✨<h2>
+<h2 align="center">Stats ✨</h2>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=smybu&show_icons=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smybu&layout=compact&theme=transparent" height="165" />
+</div>
