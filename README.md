@@ -1,16 +1,19 @@
-## Hi there 👋
+<h2 align="center">Welcome to Smybu's userpage!</h2>
 
-<!--
-**Smybu/Smybu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+```js
+console.log("Hey! I'm Smybu, a passionate Fullstack Developer and React lover ⚛️");
+console.log("Currently looking for an apprenticeship opportunity 🚀");
+console.log("On my GitHub, you'll find diverse projects built with various technologies 🛠️");
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <h3>
+    <a href="https://www.linkedin.com/in/swann-waeles/" target="_blank">LinkedIn</a> - 
+    <a href="https://swann-waeles.vercel.app/fr" target="_blank">My Website</a> - 
+    <a href="mailto:swaeles59@gmail.com" target="_blank">Mail</a>
+  </h3>
+</div>
+
+<h2 align="center">Stats ✨<h2>
