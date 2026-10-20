@@ -3,8 +3,8 @@
 <br>
 
 ```js
-console.log("Hey! I'm Smybu, a passionate Fullstack Developer and React lover ⚛️");
-console.log("Currently looking for an apprenticeship opportunity 🚀");
+console.log("Hey! I'm Smybu aka Swann WAELES, a passionate Fullstack Developer and React lover ⚛️");
+console.log("Currently looking for an job opportunity 🚀");
 console.log("On my GitHub, you'll find diverse projects built with various technologies 🛠️");
 ```
 
